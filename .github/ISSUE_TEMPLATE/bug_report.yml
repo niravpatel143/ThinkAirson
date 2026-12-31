@@ -1,0 +1,32 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include API keys or private documents. Report security problems privately; see SECURITY.md.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: The shortest code that shows it
+      render: python
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: ThinkAirson version, Python version and operating system
+    validations:
+      required: true
+  - type: textarea
+    id: errors
+    attributes:
+      label: The result's status and errors, or the traceback
+      render: text
