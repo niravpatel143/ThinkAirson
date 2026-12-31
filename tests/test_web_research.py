@@ -79,9 +79,9 @@ def test_unclosed_tags():
 
 
 def test_deeply_nested_page_is_handled_quickly():
-    started = time.monotonic()
+    started = time.thread_time()
     page("<div>" * 100_000 + "deep" + "</b>" * 100_000)
-    assert time.monotonic() - started < 10
+    assert time.thread_time() - started < 10
 
 
 def test_dates_are_never_guessed():

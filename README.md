@@ -8,7 +8,7 @@ it, the web. Every finding points to a verbatim quote and where it came from.
 It works on its own and with any Python application. It does not need the AIRSON Nova assistant, for
 which it has an optional adapter.
 
-**Status: 0.7.0, alpha.** Not yet published to PyPI.
+**Status: 0.7.0, alpha.** The API may still change before 1.0.
 
 ## What works today
 
@@ -37,8 +37,8 @@ Requires Python 3.11+. It depends on Pydantic and certifi. PDF files need the `p
 extra, and the HTTP server needs `server`.
 
 ```
-pip install .
-pip install ".[pdf,server]"
+pip install thinkairson
+pip install "thinkairson[pdf,server]"
 ```
 
 ## Use

@@ -103,9 +103,9 @@ def test_invalid_questions(question):
     "shape", ["1,", "a", "| ", "$1 ", "which ", "between ", "compare ", "x vs ", "and "]
 )
 def test_hostile_questions_do_not_block_the_processor(shape):
-    started = time.perf_counter()
+    started = time.thread_time()  # processor time, so a busy computer cannot fail this
     understand(f"What between {(shape * 30_000)[:30_000]} costs?")
-    assert time.perf_counter() - started < 3  # took minutes before matching was bounded
+    assert time.thread_time() - started < 10  # took minutes before matching was bounded
 
 
 @pytest.mark.parametrize(

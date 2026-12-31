@@ -1,7 +1,7 @@
 # HTTP server
 
 ```
-pip install ".[server]"
+pip install "thinkairson[server]"
 thinkairson-server --documents proposal_a.md proposal_b.md
 ```
 

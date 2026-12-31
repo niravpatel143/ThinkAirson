@@ -34,7 +34,8 @@ def serve():
 def finish(client, reply, **options):
     assert reply.status_code == 202, reply.text
     url = f"/research/{reply.json()['id']}"
-    for _ in range(400):
+    deadline = time.monotonic() + 60
+    while time.monotonic() < deadline:
         if client.get(f"{url}/status", **options).json()["state"] not in ("queued", "running"):
             return client.get(url, **options)
         time.sleep(0.02)

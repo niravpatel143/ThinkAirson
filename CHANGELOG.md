@@ -3,14 +3,16 @@
 This project uses [semantic versioning](https://semver.org). Before 1.0, minor versions may
 change the API.
 
-## 0.7.0 (unreleased)
+## 0.7.0 (2026-12-31)
+
+The first public release. Earlier versions were never published.
 
 - **Changed:** the project was called ThinkWise until now and is now ThinkAirson. The package, the
   import name, the main classes, the `THINKAIRSON_` settings and the `thinkairson-server` command
   are all new. Settings that start with `THINKWISE_` are ignored. Existing history databases still
   open. Older entries below use the new name.
 
-## 0.6.0 (unreleased)
+## 0.6.0 (not published)
 
 - Added the `openai` and `openai-compatible` providers. Both are optional and need `hybrid` or
   `online` mode, unless you declare a server on this computer as local.
@@ -23,7 +25,7 @@ change the API.
   bounded.
 - Added an API reference, and guides for offline mode and releasing.
 
-## 0.5.0 (unreleased)
+## 0.5.0 (not published)
 
 - Added `thinkairson.jobs`: background runs with progress, cancellation and a queue limit.
 - Added an HTTP server (`thinkairson-server`, with the `server` extra).
@@ -35,7 +37,7 @@ change the API.
 - Common Hindi and Gujarati question words are ignored, also when typed in English letters.
 - `ThinkAirsonConfig.from_env()` ignores `THINKAIRSON_SERVER_*` and `THINKAIRSON_TEST_*` variables.
 
-## 0.4.0 (unreleased)
+## 0.4.0 (not published)
 
 - Added `verify()`: checks statements against documents, pages and web search.
 - Added `compare()`: scores options on criteria, with weights and a budget.
@@ -49,7 +51,7 @@ change the API.
 - Fixed: sentences ending in a number or a footnote mark were joined to the next one.
 - Checks and comparisons may add a few passages beyond `max_evidence`.
 
-## 0.3.0 (unreleased)
+## 0.3.0 (not published)
 
 - Added `online` mode and web search through SearXNG, and `urls=` for pages you choose.
 - `hybrid` mode searches the web only when your documents lack relevant passages.
@@ -60,7 +62,7 @@ change the API.
 - Changed the default `max_tasks` from 10 to 24, and `ProviderRegistry` now takes a provider type.
 - New dependency: certifi.
 
-## 0.2.0 (unreleased)
+## 0.2.0 (not published)
 
 - Added the Ollama provider, which refuses cloud-hosted models by default.
 - Added PDF (with the `pdf` extra), DOCX, CSV, TSV and JSON files. Evidence now has `page` and
@@ -70,7 +72,7 @@ change the API.
 - Offline mode now blocks non-loopback connections made during provider calls.
 - `LLMProvider.locality` may be set per instance. `GenerationRequest` gained `should_stop`.
 
-## 0.1.0 (unreleased)
+## 0.1.0 (not published)
 
 First foundation release: configuration, typed models, provider interface, question
 understanding, planning, keyword retrieval with traceable evidence, optional model synthesis,
